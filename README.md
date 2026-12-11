@@ -57,4 +57,5 @@ Feel free to open an issue on the **[HyperFlow-App Issue Tracker](https://github
 
 ## 🙏 Acknowledgments
 
-HyperFlow was inspired by the concept of **[Plexo](https://github.com/anmolkapil/plexo)** by [@anmolkapil](https://github.com/anmolkapil).
+* HyperFlow was inspired by the concept of **[Plexo](https://github.com/anmolkapil/plexo)** by [@anmolkapil](https://github.com/anmolkapil).
+* The built-in GeckoView browser is inspired by **[SmartCookieWeb-Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview)** by CookieJarApps and powered by **[Mozilla GeckoView](https://firefox-source-docs.mozilla.org/mobile/android/geckoview/)** (MPL-2.0).
