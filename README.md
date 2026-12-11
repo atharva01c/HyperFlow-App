@@ -57,4 +57,4 @@ Feel free to open an issue on the **[HyperFlow-App Issue Tracker](https://github
 
 ## 🙏 Acknowledgments
 
-HyperFlow was inspired by the concept of **[Plexo](https://github.com/anmolkapil/plexo)** by [@anmolkapil](https://github.com/anmolkapil). I deeply appreciate their work.
+HyperFlow was inspired by the concept of **[Plexo](https://github.com/anmolkapil/plexo)** by [@anmolkapil](https://github.com/anmolkapil).
