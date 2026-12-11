@@ -1,4 +1,4 @@
-# HyperFlow - Android Download Manager
+﻿# HyperFlow - Android Download Manager
 
 HyperFlow is an Android download manager that combines multiple networks (**Wi-Fi and Cellular**) simultaneously to achieve higher download speeds.
 
@@ -10,11 +10,11 @@ HyperFlow is an Android download manager that combines multiple networks (**Wi-F
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/shot_home.png" width="31%" alt="HyperFlow Home Screen" />
+  <img src="assets/screenshots/shot_home.jpg" width="31%" alt="HyperFlow Home Screen" />
   &nbsp;&nbsp;
-  <img src="assets/screenshots/shot_detail.png" width="33%" alt="Block Matrix & Detail" />
+  <img src="assets/screenshots/shot_detail.jpg" width="33%" alt="Block Matrix & Detail" />
   &nbsp;&nbsp;
-  <img src="assets/screenshots/shot_networks.png" width="31%" alt="HyperFlow Networks" />
+  <img src="assets/screenshots/shot_networks.jpg" width="31%" alt="HyperFlow Networks" />
 </p>
 
 ---
@@ -48,14 +48,14 @@ HyperFlow is an Android download manager that combines multiple networks (**Wi-F
 
 ---
 
-## 💬 Feedback & Bug Reports
+## ðŸ’¬ Feedback & Bug Reports
 
 Found an issue or have a feature suggestion? 
 Feel free to open an issue on the **[HyperFlow-App Issue Tracker](https://github.com/atharva01c/HyperFlow-App/issues)**!
 
 ---
 
-## 🙏 Acknowledgments
+## ðŸ™ Acknowledgments
 
 * HyperFlow was inspired by the concept of **[Plexo](https://github.com/anmolkapil/plexo)** by [@anmolkapil](https://github.com/anmolkapil).
 * The built-in GeckoView browser is inspired by **[SmartCookieWeb-Preview](https://github.com/CookieJarApps/SmartCookieWeb-Preview)** by CookieJarApps and powered by **[Mozilla GeckoView](https://firefox-source-docs.mozilla.org/mobile/android/geckoview/)** (MPL-2.0).
